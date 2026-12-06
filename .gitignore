@@ -7,3 +7,4 @@ data/processed/
 data/store/
 data/app.db
 data/tenant_key.txt
+data/raw
