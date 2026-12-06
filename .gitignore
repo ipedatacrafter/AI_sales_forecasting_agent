@@ -7,4 +7,5 @@ data/processed/
 data/store/
 data/app.db
 data/tenant_key.txt
-data/raw/
+data/raw/archive
+data/raw/sales_data_main.xlsx
