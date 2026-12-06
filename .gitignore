@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+.pytest_cache/
+data/processed/
+data/store/
+data/app.db
+data/tenant_key.txt

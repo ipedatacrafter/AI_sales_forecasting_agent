@@ -1,0 +1,8 @@
+.venv
+.env
+__pycache__
+.pytest_cache
+data/processed
+data/store
+data/app.db
+data/tenant_key.txt
